@@ -40,7 +40,7 @@
 - [x] **23. Rock-West (现 rewalt:)** (`ID: 29604` / `rock-west`) — `publish` | GA4 67 pv | 2026 年 8 月升级更名 `rewalt.com`（塞舌尔 FSA `SD044` / 支付宝微信 USDT / 严苛出金手数条款）（2026-11-27 已重构上线，清除 `noindex`）
 - [x] **24. Pacific Financial Derivatives** (`ID: 29586` / `pacific-financial-derivatives`) — `publish` | GA4 60 pv | 新西兰 FMA `FSP28944`（双边仅 2 美元佣金 / ANZ・BNZ 信托 / `pfd-fx.com` 与 `pfdmarkets.com` 警示）（2026-11-27 已重构上线，清除 `noindex`）
 - [x] **25. 吉狮 (SBI FX HK)** (`ID: 29657` / `ji-shi`) — `publish` | GA4 59 pv | 香港 SFC `BHK360`（官方实查第 3 类牌照已于 2022-06-27 失效、`sbifx.com.hk` 停运，区分思佰益证券 `BGB729`）（2026-11-28 已重构为停运核查警示页，清除 `noindex` 与 `ifttt.fun` 外链）
-- [ ] **26. Magic Compass** (`ID: 29558` / `magic-compass`) — `publish` | GA4 58 pv | 香港 SFC 1 号牌
+- [x] **26. Magic Compass** (`ID: 29558` / `magic-compass`) — `publish` | GA4 58 pv | 塞浦路斯 CySEC `299/16` + 香港摩石证券 SFC `AXT242`（1/2/4/9 号牌活跃且升级虚拟资产，第 3 类于 2025-12 终止 / Raw 6 美元佣金 / 月 15 欧闲置费）（2026-11-28 已重构上线，清除 `noindex`）
 - [ ] **27. DBinvesting** (`ID: 29470` / `dbinvesting`) — `publish` | GA4 52 pv | 塞舌尔 `SD053`
 - [ ] **28. Exclusive Markets** (`ID: 29484` / `exclusive-markets`) — `publish` | GA4 51 pv | 塞舌尔 `SD031`
 - [ ] **29. APME FX** (`ID: 29434` / `apme-fx`) — `publish` | GA4 39 pv | CySEC `335/17` / Ozios
