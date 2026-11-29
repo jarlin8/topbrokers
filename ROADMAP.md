@@ -42,7 +42,7 @@
 - [x] **25. 吉狮 (SBI FX HK)** (`ID: 29657` / `ji-shi`) — `publish` | GA4 59 pv | 香港 SFC `BHK360`（官方实查第 3 类牌照已于 2022-06-27 失效、`sbifx.com.hk` 停运，区分思佰益证券 `BGB729`）（2026-11-28 已重构为停运核查警示页，清除 `noindex` 与 `ifttt.fun` 外链）
 - [x] **26. Magic Compass** (`ID: 29558` / `magic-compass`) — `publish` | GA4 58 pv | 塞浦路斯 CySEC `299/16` + 香港摩石证券 SFC `AXT242`（1/2/4/9 号牌活跃且升级虚拟资产，第 3 类于 2025-12 终止 / Raw 6 美元佣金 / 月 15 欧闲置费）（2026-11-28 已重构上线，清除 `noindex`）
 - [x] **27. DBinvesting** (`ID: 29470` / `dbinvesting`) — `publish` | GA4 52 pv | 塞舌尔 FSA `SD053` + 毛里求斯 FSC `GB25204845` + 阿联酋 CMA 第5类 `20200000197` + 加拿大 FINTRAC `M22286159`（10 美元起纯 MT5 / Pro 双边 3 美元 / 动态 1:3000 / 14 分钟自动出金）（2026-11-28 已重构上线，清除 `noindex`）
-- [ ] **28. Exclusive Markets** (`ID: 29484` / `exclusive-markets`) — `publish` | GA4 51 pv | 塞舌尔 `SD031`
+- [x] **28. Exclusive Markets** (`ID: 29484` / `exclusive-markets`) — `publish` | GA4 51 pv | 塞舌尔 FSA `SD031`（五档 MT4/MT5 账户 / 动态杠杆 1:4000 / 20%–50% 强平差异 / PAMM 与 Funded）（2026-11-29 已重构上线，清除 `noindex`）
 - [ ] **29. APME FX** (`ID: 29434` / `apme-fx`) — `publish` | GA4 39 pv | CySEC `335/17` / Ozios
 
 ### B. 剩余 8 家 `draft` S 级华语区高热度券商
