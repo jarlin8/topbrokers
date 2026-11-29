@@ -46,7 +46,7 @@
 - [x] **29. APME FX** (`ID: 29434` / `apme-fx`) — `publish` | GA4 39 pv | CySEC `335/17` / 零售品牌 OZIOS（六档纯 MT5 账户 / 1:30 杠杆 / 50% 强平 / 12 个月后梯度闲置费，清除 `TOP5` 与 `Xstation` 错标）（2026-11-29 已重构上线，Wave 2 `publish` 组全部清零）
 
 ### B. 剩余 8 家 `draft` S 级华语区高热度券商
-- [ ] **30. IEXS 盈十证券** (`ID: 28701` / `iexs`) — `draft` | GSC 26 imp | ASIC / FCA 机构 / SVG
+- [x] **30. IEXS 盈十证券** (`ID: 28701` / `iexs`) — `publish` | GSC 26 imp | 直客主体圣文森特 `IEXS LLC (282 LLC 2020)`，集团另持 FCA 机构 `923324` / ASIC `541328` / SCB `SIA-F257`（0–30 美元起 / 1:2000 杠杆 / 50 万美元险 / 2026 MT5）（2026-11-29 已重构复活上线）
 - [ ] **31. Global Prime** (`ID: 29523` / `global-prime`) — `draft` | GSC 18 imp | ASIC `385620` / VFSC
 - [ ] **32. ZFX 山海证券** (`ID: 28713` / `zfx`) — `draft` | GSC 14 imp / 1 clk | FCA / 塞舌尔 `SD027`
 - [ ] **33. RoboForex** (`ID: 29603` / `roboforex`) — `draft` | GSC 13 imp / GA4 32 pv | 伯利兹 FSC（需新建本地 `.md`）
