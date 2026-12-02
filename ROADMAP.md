@@ -50,7 +50,7 @@
 - [x] **31. Global Prime** (`ID: 29523` / `global-prime`) — `publish` | GSC 18 imp | 澳洲 ASIC `AFSL 385620` / 瓦努阿图 VFSC `40256`（0美元起 / Raw 0.0点起 / MT4/MT5 / NY4 10ms / 约2小时中位出金）（2026-11-30 已重构复活上线）
 - [x] **32. ZFX 山海证券** (`ID: 28713` / `zfx`) — `publish` | GSC 14 imp / 1 clk | 塞舌尔 FSA `SD027` 主运营 / 英国 FCA `768451` 机构（纠偏 CIMA 误标 / 1:2000 动态杠杆 / 2026 MT5 & 条款红线）（2026-11-30 已重构复活上线）
 - [x] **33. RoboForex** (`ID: 29603` / `roboforex`) — `publish` | GSC 13 imp / GA4 32 pv | 伯利兹 FSC `9759600` (`000138/32`) + 金融委员会 A 类 2 万欧赔付 + 250 万欧责任险（10 美元起 / Prime 双边 2 美元 / R StocksTrader 12,000+ / 每月 3 次周二免费出金）（2026-12-02 已新建重构复活上线）
-- [ ] **34. AETOS 艾拓思** (`ID: 28760` / `aetos`) — `draft` | GSC 8 imp | 华语区老牌高搜索词
+- [x] **34. AETOS 艾拓思** (`ID: 28760` / `aetos`) — `publish` | GSC 8 imp | 2025 年退还英国 FCA (`592778`) / 瓦努阿图 (`700450`) / 毛里求斯 (`GB23202270`) 并停运海外离岸，2026 年 3 月售予 Dynamic Fintech 仅余澳洲 ASIC `313016`（2026-12-02 已重构复活为现状核查页）
 - [ ] **35. KVB 昆仑国际** (`ID: 29552` / `kvb`) — `draft` | GSC 8 imp / GA4 41 pv | 现 CLSA Premium
 - [ ] **36. CXM 希盟** (`ID: 28703` / `cxm`) — `draft` | GSC 6 imp | FCA / 柬埔寨 SERC `042`
 - [ ] **37. AUS Global** (`ID: 29441` / `aus-global`) — `draft` | GSC 3 imp / GA4 26 pv | 华语区高热度赞助商
