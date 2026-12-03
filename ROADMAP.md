@@ -53,7 +53,7 @@
 - [x] **34. AETOS 艾拓思** (`ID: 28760` / `aetos`) — `publish` | GSC 8 imp | 2025 年退还英国 FCA (`592778`) / 瓦努阿图 (`700450`) / 毛里求斯 (`GB23202270`) 并停运海外离岸，2026 年 3 月售予 Dynamic Fintech 仅余澳洲 ASIC `313016`（2026-12-02 已重构复活为现状核查页）
 - [x] **35. KVB 昆仑国际** (`ID: 29552` / `kvb`) — `publish` | GSC 8 imp / GA4 41 pv | 现行零售品牌 KVB Plus (`kvbplus.com`) 持澳洲 ASIC `700308` + 毛里求斯 FSC `GB26206294`，彻底厘清长期停牌的中信系 CLSA Premium (`6877.HK`)（2026-12-03 已重构复活上线）
 - [x] **36. CXM 希盟** (`ID: 28703` / `cxm`) — `publish` | GSC 6 imp | 英国 FCA `966753` 机构 / 阿联酋 CMA `20200000267` / 塞舌尔 `SD231` / 毛里求斯 `GB21026337` / 柬埔寨 SERC `042` / 南非 `FSP49128` + 500 万美元险（TradingView 直连 / CXM Trader / 10 美元起与无限杠杆）（2026-12-03 已重构复活上线）
-- [ ] **37. AUS Global** (`ID: 29441` / `aus-global`) — `draft` | GSC 3 imp / GA4 26 pv | 华语区高热度赞助商
+- [x] **37. AUS Global** (`ID: 29441` / `aus-global`) — `publish` | GSC 3 imp / GA4 26 pv | 塞浦路斯 CySEC `350/17` / 澳洲 ASIC `427848` / 阿联酋 SCA `20200000207` / 南非 `52171` / 毛里求斯 `GB23201412`（50 美元起 / cTrader & AUS Social / 银联支付宝微信 0 费）（2026-12-03 已重构复活上线，**Wave 2 全部 22 家清零收官**）
 
 ---
 
