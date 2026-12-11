@@ -62,7 +62,7 @@
 - [x] **38. 盈透证券 Interactive Brokers** (`ID: 28722` / `yingtou`) — `publish` | GSC 1 imp / GA4 28 pv | 纳斯达克 `IBKR` · 美国 SEC/FINRA/NFA + 英国 FCA `208159` + 香港 SFC `BBI246` + 新加坡 MAS + 澳洲 ASIC（0 美元起 / 0.2bps 外汇 / 3.38% 现金息 / IBKR Desktop）（2026-12-04 已重构复活上线）
 - [x] **39. Trading.com** (`ID: 28751` / `trading-com`) — `publish` | GA4 18 pv | XM 同集团全在岸持牌 · 美国 CFTC/NFA `0516820` + 英国 FCA `705428` + 澳洲 ASIC `443670` + 欧盟 CySEC `256/14`（50 美元/英镑起 / 0 佣金 / MT5 & TradingView WebTrader）（2026-12-04 已重构复活上线）
 - [x] **40. Trading 212** (`ID: 28773` / `trading-212`) — `publish` | GA4 44 pv | 英国 FCA `609146` + 欧盟 CySEC `398/21` + 德国 BaFin `10109603` + 澳洲 ASIC `541122` + 保加利亚 FSC `RG-03-0237`（500 万用户 / 1 英镑零佣实股与 ISA / 4.00% 现金息 / 无 MT4/MT5）（2026-12-09 已重构复活上线）
-- [ ] **41. Deriv** (`ID: 28786` / `deriv`) — `draft` | GA4 42 pv | MFSA / SCA / BVI / VFSC
+- [x] **41. Deriv** (`ID: 28786` / `deriv`) — `publish` | GA4 42 pv | 原 Binary.com 升级品牌 · 马耳他 MFSA / 阿联酋 SCA / 开曼 CIMA `406695` / 纳闽投行 `260160BI` / BVI / 毛里求斯 / 瓦努阿图 + FinCom（5 美元起 / MT5 Zero & cTrader & Deriv X / 24/7 合成指数）（2026-12-11 已重构复活上线）
 - [ ] **42. Trade Nation** (`ID: 28755` / `trade-nation`) — `draft` | GA4 39 pv | FCA 固定点差老牌
 - [ ] **43. OctaFX (Octa)** (`ID: 28757` / `octafx`) — `draft` | GA4 38 pv | CySEC `372/18` + 离岸
 - [ ] **44. Skilling** (`ID: 28753` / `skilling`) — `draft` | GSC 4 imp / GA4 35 pv | CySEC / FSA
